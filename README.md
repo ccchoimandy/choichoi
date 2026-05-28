@@ -9,7 +9,7 @@ npm install
 npm run dev
 ```
 
-打开 `http://localhost:3000`，使用 `admin / 123` 登录。
+打开 `http://localhost:3000`，登录。
 
 ## Vercel 部署
 
